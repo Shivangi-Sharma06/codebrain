@@ -1,0 +1,5 @@
+app:
+  model_name: Qwen2.5-Coder-7B-Instruct
+  retrieval_limit: 8
+  mock_graph_path: graph/mock_graph.json
+  sample_data_path: data/samples/code_generation_samples.jsonl

@@ -1,0 +1,3 @@
+{"instruction":"Build an async FastAPI backend using PostgreSQL","context":"Use SQLAlchemy and Pydantic models.","response":"Create async endpoints and a PostgreSQL session layer."}
+{"instruction":"Generate a QLoRA fine-tuning script for Qwen2.5-Coder-7B-Instruct","context":"Use PEFT, TRL, and sample data fallback.","response":"Configure LoRA adapters, dataset formatting, and a dry-run training loop."}
+{"instruction":"Evaluate code generation outputs on HumanEval and MBPP","context":"Report pass@1, pass@k, and execution success rate.","response":"Load benchmark samples and aggregate deterministic metrics."}

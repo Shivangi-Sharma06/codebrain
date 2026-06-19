@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codebrain"
+version = "0.1.0"
+description = "GraphRAG-powered code generation research project"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "pydantic>=2.8",
+  "typer>=0.12",
+  "PyYAML>=6.0",
+  "neo4j>=5.20",
+  "transformers>=4.43",
+  "datasets>=2.20",
+  "peft>=0.12",
+  "trl>=0.11",
+  "accelerate>=0.33",
+  "pytest>=8.0",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6"]
+
+[project.scripts]
+codebrain = "main:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

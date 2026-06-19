@@ -1,0 +1,14 @@
+venv/
+.venv/
+
+__pycache__/
+
+data/raw/
+data/processed/
+
+models/
+
+*.pyc
+*.pyo
+
+.env

@@ -1,0 +1,8 @@
+training:
+  model_name: Qwen2.5-Coder-7B-Instruct
+  output_dir: models/qlora
+  learning_rate: 0.0002
+  batch_size: 2
+  num_train_epochs: 1
+  max_steps: 10
+  dataset_root: data/samples

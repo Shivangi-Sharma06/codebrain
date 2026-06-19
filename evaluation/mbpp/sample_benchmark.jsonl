@@ -1,0 +1,3 @@
+{"task_id":"mbpp_1","prompt":"Return the sum of two integers.","reference":"def add(a: int, b: int) -> int:\n    return a + b"}
+{"task_id":"mbpp_2","prompt":"Count the vowels in a string.","reference":"def count_vowels(text: str) -> int:\n    return sum(1 for char in text.lower() if char in 'aeiou')"}
+{"task_id":"mbpp_3","prompt":"Flatten a nested list of integers.","reference":"def flatten(values: list[list[int]]) -> list[int]:\n    return [item for sublist in values for item in sublist]"}
